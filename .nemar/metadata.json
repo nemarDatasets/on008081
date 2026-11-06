@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008081",
+  "source": "openneuro",
+  "source_id": "ds008081",
+  "title": "REAL-ErgoSSVEP: EEG and ergonomic dataset of steady-state visual evoked potentials under realistic backgrounds",
+  "authors": {
+    "Tairan Liang": {},
+    "Jinke Fan": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008081.v1.0.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Hubei Provincial Key Research and Development Project (2025BEB003)"
+    },
+    {
+      "funder_name": "he Outstanding Youth Science and Technology Innovation Team Project for Colleges and Universities of Hubei Province of China (T2023013)"
+    }
+  ]
+}
