@@ -1,36 +1,77 @@
 {
   "version": "2.0",
-  "dataset_id": "on008081",
-  "source": "openneuro",
-  "source_id": "ds008081",
+  "pipeline_stage": "validated",
   "title": "REAL-ErgoSSVEP: EEG and ergonomic dataset of steady-state visual evoked potentials under realistic backgrounds",
-  "authors": {
-    "Tairan Liang": {},
-    "Jinke Fan": {}
-  },
   "license": "CC0",
   "dataset_type": "raw",
+  "authors": {
+    "Tairan Liang": {
+      "orcid": "0009-0003-3957-4298"
+    },
+    "Jinke Fan": {}
+  },
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008081.v1.0.2",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008081",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008081",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
-      "funder_name": "Hubei Provincial Key Research and Development Project (2025BEB003)"
+      "funder_name": "Hubei Provincial Key Research and Development Project",
+      "award_number": "2025BEB003"
     },
     {
-      "funder_name": "he Outstanding Youth Science and Technology Innovation Team Project for Colleges and Universities of Hubei Province of China (T2023013)"
+      "funder_name": "Outstanding Youth Science and Technology Innovation Team Project for Colleges and Universities of Hubei Province of China",
+      "award_number": "T2023013"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "REAL-ErgoSSVEP is an EEG and ergonomic dataset of steady-state visual evoked potentials (SSVEP) recorded while stimuli were presented over realistic visual backgrounds. It accompanies a data descriptor submitted to Scientific Data and is intended to support research on SSVEP-based brain-computer interfaces under ecologically valid conditions. Source code, data export pipelines, and technical validation notebooks are provided in an associated GitHub repository.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "ergonomics"
+    },
+    {
+      "term": "realistic backgrounds"
+    }
+  ],
+  "source_hash": "5110bc9e0eb2e752517670c174ed61c18f50c88677b258443be8ef076b579f86"
 }
