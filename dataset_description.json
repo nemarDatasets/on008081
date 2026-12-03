@@ -14,7 +14,7 @@
       "CodeURL": "https://mne.tools/mne-bids/"
     }
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008081.v1.0.2",
+  "DatasetDOI": "10.82901/nemar.on008081",
   "Funding": [
     "Hubei Provincial Key Research and Development Project (2025BEB003)",
     "he Outstanding Youth Science and Technology Innovation Team Project for Colleges and Universities of Hubei Province of China (T2023013)"
@@ -28,5 +28,6 @@
       "URL": "https://openneuro.org/datasets/ds008081/versions/1.0.2",
       "Version": "1.0.2"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
