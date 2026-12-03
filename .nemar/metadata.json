@@ -2,6 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "REAL-ErgoSSVEP: EEG and ergonomic dataset of steady-state visual evoked potentials under realistic backgrounds",
+  "description": "REAL-ErgoSSVEP is an EEG dataset of steady-state visual evoked potentials (SSVEP) recorded while participants viewed stimuli over realistic visual backgrounds. It also includes ergonomic measures, supporting research on brain-computer interface design and visual comfort under realistic conditions. The dataset accompanies a paper submitted to Scientific Data, and source code and technical validation notebooks are available on GitHub.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,6 +11,26 @@
     },
     "Jinke Fan": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "SSVEP"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "ergonomics"
+    },
+    {
+      "term": "realistic backgrounds"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008081.v1.0.2",
@@ -38,12 +59,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "13.07 GB (185 files)"
   ],
   "formats": [
     ".eeg",
@@ -55,23 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "REAL-ErgoSSVEP is an EEG and ergonomic dataset of steady-state visual evoked potentials (SSVEP) recorded while stimuli were presented over realistic visual backgrounds. It accompanies a data descriptor submitted to Scientific Data and is intended to support research on SSVEP-based brain-computer interfaces under ecologically valid conditions. Source code, data export pipelines, and technical validation notebooks are provided in an associated GitHub repository.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "steady-state visual evoked potentials"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "ergonomics"
-    },
-    {
-      "term": "realistic backgrounds"
-    }
-  ],
-  "source_hash": "5110bc9e0eb2e752517670c174ed61c18f50c88677b258443be8ef076b579f86"
+  "source_hash": "e21e1aacd5e48c1ec74a6a9d2275d4a71c1eca18d5f3562908d7176e5e78dafe"
 }
